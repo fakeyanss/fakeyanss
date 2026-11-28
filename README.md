@@ -37,10 +37,11 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) ([v1.0.3](https://github.com/fakeyanss/jt808-server-go/releases/tag/v1.0.3), 1 week ago) - JT/T 808 / JT/T 1078 / 苏标主动安全的终端接入服务。一套协议内核，支持 Standalone 单进程与 Cluster 多角色部署。
+- [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) ([v1.0.4](https://github.com/fakeyanss/jt808-server-go/releases/tag/v1.0.4), today) - JT/T 808 / JT/T 1078 / 苏标主动安全的终端接入服务。一套协议内核，支持 Standalone 单进程与 Cluster 多角色部署。
 
 #### 🔨 My recent Pull Requests
 
+- [feat: 四角色暴露 /metrics，支持空 admin token 免鉴权](https://github.com/fakeyanss/jt808-server-go/pull/64) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (today)
 - [refactor(auth): 鉴权码改为按手机号计算，删除 auth_code 并重组 deploy](https://github.com/fakeyanss/jt808-server-go/pull/63) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
 - [feat(build): 新增模拟终端镜像并收敛构建入口](https://github.com/fakeyanss/jt808-server-go/pull/62) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
 - [refactor: 按包结构评审报告收敛协议、仓储、契约与 API 分层](https://github.com/fakeyanss/jt808-server-go/pull/61) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
@@ -50,7 +51,6 @@
 - [refactor(build): 单机入口统一为 jt-server-standalone](https://github.com/fakeyanss/jt808-server-go/pull/57) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
 - [docs: 同步 README 与文档的 Mermaid 主题和集群多副本样式](https://github.com/fakeyanss/jt808-server-go/pull/56) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
 - [refactor(build): 收敛 release 构建路径到单一入口清单](https://github.com/fakeyanss/jt808-server-go/pull/55) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
-- [test(cluster): 集群模式终端级冒烟（含两个集群缺陷修复）](https://github.com/fakeyanss/jt808-server-go/pull/54) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (2 weeks ago)
 
 #### ⭐ Recent Stars
 
