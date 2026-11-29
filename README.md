@@ -22,14 +22,15 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) - JT/T 808 / JT/T 1078 / 苏标主动安全的终端接入服务。一套协议内核，支持 Standalone 单进程与 Cluster 多角色部署。 (today)
+- [fakeyanss/luxi](https://github.com/fakeyanss/luxi) - A universal storage gateway supports storage access using the AWS S3 protocol, with alternative underlying storage options including local file systems, NFS, object storage, WebDAV, and more. (today)
+- [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) - JT/T 808 / JT/T 1078 / 苏标主动安全的终端接入服务。一套协议内核，支持 Standalone 单进程与 Cluster 多角色部署。 (1 day ago)
 - [fakeyanss/blog](https://github.com/fakeyanss/blog) - blog (2 weeks ago)
 - [fakeyanss/leetcode-golang](https://github.com/fakeyanss/leetcode-golang) -  (10 months ago)
 - [fakeyanss/dotfiles](https://github.com/fakeyanss/dotfiles) - [refactoring] More than dotfiles. Manager your dotfiles and custom function. (11 months ago)
 
 #### 🌱 My latest projects
 
-- [fakeyanss/luxi](https://github.com/fakeyanss/luxi) - [WIP] A universal storage gateway supports storage access using the AWS S3 protocol, with alternative underlying storage options including local file systems, NFS, object storage, WebDAV, and more.
+- [fakeyanss/luxi](https://github.com/fakeyanss/luxi) - A universal storage gateway supports storage access using the AWS S3 protocol, with alternative underlying storage options including local file systems, NFS, object storage, WebDAV, and more.
 - [fakeyanss/graft](https://github.com/fakeyanss/graft) - Golang implementation of the Raft consensus protocol
 - [fakeyanss/flink-k8s-studio](https://github.com/fakeyanss/flink-k8s-studio) - Platform for submitting, scheduling, and managing Flink jobs. Integration with Apache/Flink-Kubernetes-Operator.
 - [fakeyanss/nvim-conf](https://github.com/fakeyanss/nvim-conf) - Neovim configuration, pure lua config, and fast to start.
@@ -37,20 +38,20 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) ([v1.0.4](https://github.com/fakeyanss/jt808-server-go/releases/tag/v1.0.4), today) - JT/T 808 / JT/T 1078 / 苏标主动安全的终端接入服务。一套协议内核，支持 Standalone 单进程与 Cluster 多角色部署。
+- [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) ([v1.0.4](https://github.com/fakeyanss/jt808-server-go/releases/tag/v1.0.4), 1 day ago) - JT/T 808 / JT/T 1078 / 苏标主动安全的终端接入服务。一套协议内核，支持 Standalone 单进程与 Cluster 多角色部署。
 
 #### 🔨 My recent Pull Requests
 
-- [feat: 四角色暴露 /metrics，支持空 admin token 免鉴权](https://github.com/fakeyanss/jt808-server-go/pull/64) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (today)
+- [feat: rebuild stateless S3 gateway](https://github.com/fakeyanss/luxi/pull/1) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (today)
+- [feat: 四角色暴露 /metrics，支持空 admin token 免鉴权](https://github.com/fakeyanss/jt808-server-go/pull/64) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 day ago)
 - [refactor(auth): 鉴权码改为按手机号计算，删除 auth_code 并重组 deploy](https://github.com/fakeyanss/jt808-server-go/pull/63) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
 - [feat(build): 新增模拟终端镜像并收敛构建入口](https://github.com/fakeyanss/jt808-server-go/pull/62) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
-- [refactor: 按包结构评审报告收敛协议、仓储、契约与 API 分层](https://github.com/fakeyanss/jt808-server-go/pull/61) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
-- [build(docker): make GOPROXY a build arg defaulting to the official proxy](https://github.com/fakeyanss/jt808-server-go/pull/60) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
-- [feat(action): emit control-side hooks with stable event ids](https://github.com/fakeyanss/jt808-server-go/pull/59) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
-- [fix(config): reject uplink.sink=http in standalone mode](https://github.com/fakeyanss/jt808-server-go/pull/58) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
-- [refactor(build): 单机入口统一为 jt-server-standalone](https://github.com/fakeyanss/jt808-server-go/pull/57) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
-- [docs: 同步 README 与文档的 Mermaid 主题和集群多副本样式](https://github.com/fakeyanss/jt808-server-go/pull/56) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
-- [refactor(build): 收敛 release 构建路径到单一入口清单](https://github.com/fakeyanss/jt808-server-go/pull/55) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
+- [refactor: 按包结构评审报告收敛协议、仓储、契约与 API 分层](https://github.com/fakeyanss/jt808-server-go/pull/61) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (2 weeks ago)
+- [build(docker): make GOPROXY a build arg defaulting to the official proxy](https://github.com/fakeyanss/jt808-server-go/pull/60) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (2 weeks ago)
+- [feat(action): emit control-side hooks with stable event ids](https://github.com/fakeyanss/jt808-server-go/pull/59) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (2 weeks ago)
+- [fix(config): reject uplink.sink=http in standalone mode](https://github.com/fakeyanss/jt808-server-go/pull/58) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (2 weeks ago)
+- [refactor(build): 单机入口统一为 jt-server-standalone](https://github.com/fakeyanss/jt808-server-go/pull/57) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (2 weeks ago)
+- [docs: 同步 README 与文档的 Mermaid 主题和集群多副本样式](https://github.com/fakeyanss/jt808-server-go/pull/56) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (2 weeks ago)
 
 #### ⭐ Recent Stars
 
