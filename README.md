@@ -22,8 +22,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [fakeyanss/luxi](https://github.com/fakeyanss/luxi) - A universal storage gateway supports storage access using the AWS S3 protocol, with alternative underlying storage options including local file systems, NFS, object storage, WebDAV, and more. (2 days ago)
-- [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) - JT/T 808 / JT/T 1078 / 苏标主动安全的终端接入服务。一套协议内核，支持 Standalone 单进程与 Cluster 多角色部署。 (6 days ago)
+- [fakeyanss/luxi](https://github.com/fakeyanss/luxi) - A universal storage gateway supports storage access using the AWS S3 protocol, with alternative underlying storage options including local file systems, NFS, object storage, WebDAV, and more. (today)
+- [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) - JT/T 808 / JT/T 1078 / 苏标主动安全的终端接入服务。一套协议内核，支持 Standalone 单进程与 Cluster 多角色部署。 (1 week ago)
 - [fakeyanss/blog](https://github.com/fakeyanss/blog) - blog (3 weeks ago)
 - [fakeyanss/leetcode-golang](https://github.com/fakeyanss/leetcode-golang) -  (10 months ago)
 - [fakeyanss/dotfiles](https://github.com/fakeyanss/dotfiles) - [refactoring] More than dotfiles. Manager your dotfiles and custom function. (11 months ago)
@@ -38,25 +38,25 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) ([v1.0.4](https://github.com/fakeyanss/jt808-server-go/releases/tag/v1.0.4), 6 days ago) - JT/T 808 / JT/T 1078 / 苏标主动安全的终端接入服务。一套协议内核，支持 Standalone 单进程与 Cluster 多角色部署。
+- [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) ([v1.0.4](https://github.com/fakeyanss/jt808-server-go/releases/tag/v1.0.4), 1 week ago) - JT/T 808 / JT/T 1078 / 苏标主动安全的终端接入服务。一套协议内核，支持 Standalone 单进程与 Cluster 多角色部署。
 
 #### 🔨 My recent Pull Requests
 
-- [refactor: rename s3proxy backend to s3](https://github.com/fakeyanss/luxi/pull/7) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (1 day ago)
-- [ci: add GitHub Actions verification workflow](https://github.com/fakeyanss/luxi/pull/6) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (1 day ago)
-- [feat: native object-store providers via official Go SDKs](https://github.com/fakeyanss/luxi/pull/5) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (2 days ago)
-- [feat: add first-class NFS backend](https://github.com/fakeyanss/luxi/pull/4) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (3 days ago)
-- [fix: boto3/aws-cli SigV4 compatibility](https://github.com/fakeyanss/luxi/pull/3) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (3 days ago)
-- [feat: complete M2-M4 milestones](https://github.com/fakeyanss/luxi/pull/2) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (4 days ago)
-- [feat: rebuild stateless S3 gateway](https://github.com/fakeyanss/luxi/pull/1) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (5 days ago)
-- [feat: 四角色暴露 /metrics，支持空 admin token 免鉴权](https://github.com/fakeyanss/jt808-server-go/pull/64) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (6 days ago)
-- [refactor(auth): 鉴权码改为按手机号计算，删除 auth_code 并重组 deploy](https://github.com/fakeyanss/jt808-server-go/pull/63) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (1 week ago)
-- [feat(build): 新增模拟终端镜像并收敛构建入口](https://github.com/fakeyanss/jt808-server-go/pull/62) on [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) (2 weeks ago)
+- [docs: redraw layered architecture with trust chain](https://github.com/fakeyanss/luxi/pull/11) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (today)
+- [docs: redraw layered architecture with trust chain](https://github.com/fakeyanss/luxi/pull/10) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (today)
+- [refactor: consolidate CI, s3 backend naming and single backend interface](https://github.com/fakeyanss/luxi/pull/9) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (today)
+- [refactor: one backend interface, private native primitives](https://github.com/fakeyanss/luxi/pull/8) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (today)
+- [refactor: rename s3proxy backend to s3](https://github.com/fakeyanss/luxi/pull/7) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (2 days ago)
+- [ci: add GitHub Actions verification workflow](https://github.com/fakeyanss/luxi/pull/6) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (2 days ago)
+- [feat: native object-store providers via official Go SDKs](https://github.com/fakeyanss/luxi/pull/5) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (3 days ago)
+- [feat: add first-class NFS backend](https://github.com/fakeyanss/luxi/pull/4) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (4 days ago)
+- [fix: boto3/aws-cli SigV4 compatibility](https://github.com/fakeyanss/luxi/pull/3) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (4 days ago)
+- [feat: complete M2-M4 milestones](https://github.com/fakeyanss/luxi/pull/2) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (5 days ago)
 
 #### ⭐ Recent Stars
 
-- [heartleo/zlib](https://github.com/heartleo/zlib) - A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents. (2 weeks ago)
-- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - Keep your coding agent up to date with the latest web best practices (2 weeks ago)
-- [AresCNZJ/DpadTV](https://github.com/AresCNZJ/DpadTV) - LibreTV 的 Android TV 原生客户端，不依赖 WebView (4 weeks ago)
+- [heartleo/zlib](https://github.com/heartleo/zlib) - A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents. (3 weeks ago)
+- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - Keep your coding agent up to date with the latest web best practices (3 weeks ago)
+- [AresCNZJ/DpadTV](https://github.com/AresCNZJ/DpadTV) - LibreTV 的 Android TV 原生客户端，不依赖 WebView (1 month ago)
 - [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV) - 一分钟搭建影视站，支持Docker等部署方式 (1 month ago)
 - [rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) - 关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。 (1 month ago)
