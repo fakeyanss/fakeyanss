@@ -23,7 +23,7 @@
 #### 👷 Check out what I'm currently working on
 
 - [fakeyanss/luxi](https://github.com/fakeyanss/luxi) - A universal storage gateway supports storage access using the AWS S3 protocol, with alternative underlying storage options including local file systems, NFS, object storage, WebDAV, and more. (today)
-- [mess-around/.github](https://github.com/mess-around/.github) -  (today)
+- [mess-around/.github](https://github.com/mess-around/.github) -  (1 day ago)
 - [fakeyanss/jt808-server-go](https://github.com/fakeyanss/jt808-server-go) - JT/T 808 / JT/T 1078 / 苏标主动安全的终端接入服务。一套协议内核，支持 Standalone 单进程与 Cluster 多角色部署。 (1 week ago)
 - [fakeyanss/blog](https://github.com/fakeyanss/blog) - blog (3 weeks ago)
 - [fakeyanss/leetcode-golang](https://github.com/fakeyanss/leetcode-golang) -  (10 months ago)
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [docs: redraw layered architecture with trust chain](https://github.com/fakeyanss/luxi/pull/11) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (today)
-- [docs: redraw layered architecture with trust chain](https://github.com/fakeyanss/luxi/pull/10) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (today)
-- [refactor: consolidate CI, s3 backend naming and single backend interface](https://github.com/fakeyanss/luxi/pull/9) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (today)
-- [refactor: one backend interface, private native primitives](https://github.com/fakeyanss/luxi/pull/8) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (today)
-- [refactor: rename s3proxy backend to s3](https://github.com/fakeyanss/luxi/pull/7) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (2 days ago)
-- [ci: add GitHub Actions verification workflow](https://github.com/fakeyanss/luxi/pull/6) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (2 days ago)
-- [feat: native object-store providers via official Go SDKs](https://github.com/fakeyanss/luxi/pull/5) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (3 days ago)
-- [feat: add first-class NFS backend](https://github.com/fakeyanss/luxi/pull/4) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (4 days ago)
-- [fix: boto3/aws-cli SigV4 compatibility](https://github.com/fakeyanss/luxi/pull/3) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (4 days ago)
-- [feat: complete M2-M4 milestones](https://github.com/fakeyanss/luxi/pull/2) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (5 days ago)
+- [feat: close the client-facing protocol gaps](https://github.com/fakeyanss/luxi/pull/14) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (today)
+- [fix: complete S3 protocol edge cases](https://github.com/fakeyanss/luxi/pull/13) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (today)
+- [feat: virtual-host-style addressing and S3 single-char delimiter](https://github.com/fakeyanss/luxi/pull/12) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (today)
+- [docs: redraw layered architecture with trust chain](https://github.com/fakeyanss/luxi/pull/11) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (1 day ago)
+- [docs: redraw layered architecture with trust chain](https://github.com/fakeyanss/luxi/pull/10) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (1 day ago)
+- [refactor: consolidate CI, s3 backend naming and single backend interface](https://github.com/fakeyanss/luxi/pull/9) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (1 day ago)
+- [refactor: one backend interface, private native primitives](https://github.com/fakeyanss/luxi/pull/8) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (1 day ago)
+- [refactor: rename s3proxy backend to s3](https://github.com/fakeyanss/luxi/pull/7) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (3 days ago)
+- [ci: add GitHub Actions verification workflow](https://github.com/fakeyanss/luxi/pull/6) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (3 days ago)
+- [feat: native object-store providers via official Go SDKs](https://github.com/fakeyanss/luxi/pull/5) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (4 days ago)
 
 #### ⭐ Recent Stars
 
