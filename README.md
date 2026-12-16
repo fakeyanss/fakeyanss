@@ -51,12 +51,12 @@
 - [refactor: one backend interface, private native primitives](https://github.com/fakeyanss/luxi/pull/8) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (1 week ago)
 - [refactor: rename s3proxy backend to s3](https://github.com/fakeyanss/luxi/pull/7) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (1 week ago)
 - [ci: add GitHub Actions verification workflow](https://github.com/fakeyanss/luxi/pull/6) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (1 week ago)
-- [feat: native object-store providers via official Go SDKs](https://github.com/fakeyanss/luxi/pull/5) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (1 week ago)
+- [feat: native object-store providers via official Go SDKs](https://github.com/fakeyanss/luxi/pull/5) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (2 weeks ago)
 
 #### ⭐ Recent Stars
 
+- [kevin-2023-code/Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions) - 2026 &amp; 2027 tech interview and OA questions reported at 350&#43; companies — Google, Meta, Amazon, OpenAI, Anthropic — by company, round, level and month. Every row opens on TrueInterview. Synced hourly. (1 day ago)
 - [heartleo/zlib](https://github.com/heartleo/zlib) - A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents. (1 month ago)
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - Keep your coding agent up to date with the latest web best practices (1 month ago)
 - [AresCNZJ/DpadTV](https://github.com/AresCNZJ/DpadTV) - LibreTV 的 Android TV 原生客户端，不依赖 WebView (1 month ago)
 - [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV) - 一分钟搭建影视站，支持Docker等部署方式 (1 month ago)
-- [rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) - 关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。 (1 month ago)
