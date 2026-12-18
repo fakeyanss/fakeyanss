@@ -55,7 +55,7 @@
 
 #### ⭐ Recent Stars
 
-- [kevin-2023-code/Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions) - 2026 &amp; 2027 tech interview and OA questions reported at 350&#43; companies — Google, Meta, Amazon, OpenAI, Anthropic — by company, round, level and month. Every row opens on TrueInterview. Synced hourly. (2 days ago)
+- [kevin-2023-code/Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions) - 2026 &amp; 2027 tech interview and OA questions reported at 350&#43; companies — Google, Meta, Amazon, OpenAI, Anthropic — by company, round, level and month. Every row opens on TrueInterview. Synced hourly. (3 days ago)
 - [heartleo/zlib](https://github.com/heartleo/zlib) - A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents. (1 month ago)
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - Keep your coding agent up to date with the latest web best practices (1 month ago)
 - [AresCNZJ/DpadTV](https://github.com/AresCNZJ/DpadTV) - LibreTV 的 Android TV 原生客户端，不依赖 WebView (1 month ago)
