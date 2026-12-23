@@ -51,7 +51,7 @@
 - [refactor: one backend interface, private native primitives](https://github.com/fakeyanss/luxi/pull/8) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (2 weeks ago)
 - [refactor: rename s3proxy backend to s3](https://github.com/fakeyanss/luxi/pull/7) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (2 weeks ago)
 - [ci: add GitHub Actions verification workflow](https://github.com/fakeyanss/luxi/pull/6) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (2 weeks ago)
-- [feat: native object-store providers via official Go SDKs](https://github.com/fakeyanss/luxi/pull/5) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (2 weeks ago)
+- [feat: native object-store providers via official Go SDKs](https://github.com/fakeyanss/luxi/pull/5) on [fakeyanss/luxi](https://github.com/fakeyanss/luxi) (3 weeks ago)
 
 #### ⭐ Recent Stars
 
